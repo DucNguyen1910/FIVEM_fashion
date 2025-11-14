@@ -1,0 +1,25 @@
+{
+  "name": "women-store",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "admin",
+    "consumer",
+    "server"
+  ],
+  "scripts": {
+    "dev:admin": "yarn workspace admin dev",
+    "dev:consumer": "yarn workspace consumer dev",
+    "dev:server": "cd server && dotnet run",
+    "build:admin": "yarn workspace admin build",
+    "build:consumer": "yarn workspace consumer build",
+    "test:admin": "yarn workspace admin test",
+    "test:consumer": "yarn workspace consumer test"
+  },
+  "dependencies": {
+    "react-router-dom": "^6.28.0",
+    "rechart": "^0.0.1"
+  }
+}

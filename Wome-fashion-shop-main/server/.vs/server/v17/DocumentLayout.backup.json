@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|d:\\fivem api\\wome-fashion-shop-main\\server\\service\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|solutionrelative:service\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|d:\\fivem api\\wome-fashion-shop-main\\server\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|solutionrelative:models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|d:\\fivem api\\wome-fashion-shop-main\\server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|d:\\fivem api\\wome-fashion-shop-main\\server\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|d:\\fivem api\\wome-fashion-shop-main\\server\\service\\userinterface\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|solutionrelative:service\\userinterface\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|d:\\fivem api\\wome-fashion-shop-main\\server\\service\\userinterface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5C6BD17-2ECA-41E3-B895-CDA844713B50}|server.csproj|solutionrelative:service\\userinterface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Service\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Service\\IEmailService.cs",
+              "ToolTip": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Service\\IEmailService.cs",
+              "RelativeToolTip": "Service\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:37:08.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Models\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Models\\EmailSettings.cs",
+              "ToolTip": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Models\\EmailSettings.cs",
+              "RelativeToolTip": "Models\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:33:41.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T14:31:50.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Service\\UserInterface\\UserService.cs",
+              "RelativeDocumentMoniker": "Service\\UserInterface\\UserService.cs",
+              "ToolTip": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Service\\UserInterface\\UserService.cs",
+              "RelativeToolTip": "Service\\UserInterface\\UserService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwEgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T02:01:43.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T02:22:57.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Service\\UserInterface\\IUserService.cs",
+              "RelativeDocumentMoniker": "Service\\UserInterface\\IUserService.cs",
+              "ToolTip": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\Service\\UserInterface\\IUserService.cs",
+              "RelativeToolTip": "Service\\UserInterface\\IUserService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T02:01:16.171Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

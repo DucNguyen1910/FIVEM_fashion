@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-background {
+  background: linear-gradient(135deg, black 50%, white 50%);
+}
+
+.dashboard-background {
+  background: white; /* Nền trắng cho Dashboard */
+}

@@ -1,0 +1,183 @@
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\appsettings.Development.json
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\appsettings.json
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\server.exe
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\server.deps.json
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\server.runtimeconfig.json
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\server.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\server.pdb
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.csproj.AssemblyReference.cache
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.GeneratedMSBuildEditorConfig.editorconfig
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.AssemblyInfoInputs.cache
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.AssemblyInfo.cs
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.csproj.CoreCompileInputs.cache
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.MvcApplicationPartsAssemblyInfo.cs
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.MvcApplicationPartsAssemblyInfo.cache
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\staticwebassets\msbuild.server.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\staticwebassets\msbuild.build.server.props
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.server.props
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.server.props
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\staticwebassets.pack.json
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\staticwebassets.build.json
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\staticwebassets.development.json
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\scopedcss\bundle\server.styles.css
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.csproj.CopyComplete
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.dll
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\refint\server.dll
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.pdb
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\server.genruntimeconfig.cache
+D:\Women-Fashion-Store\women-store\server\obj\Debug\net6.0\ref\server.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Humanizer.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Runtime.Caching.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\AutoMapper.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Extensions.Identity.Core.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\MailKit.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\MimeKit.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Formats.Asn1.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\server.staticwebassets.runtime.json
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\Women-Fashion-Store\women-store\server\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\appsettings.Development.json
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\appsettings.json
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\server.staticwebassets.runtime.json
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\server.exe
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\server.deps.json
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\server.runtimeconfig.json
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\server.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\server.pdb
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\AutoMapper.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\BouncyCastle.Cryptography.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Humanizer.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\MailKit.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Extensions.Identity.Core.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Extensions.Identity.Stores.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\MimeKit.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Formats.Asn1.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Runtime.Caching.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.csproj.AssemblyReference.cache
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.GeneratedMSBuildEditorConfig.editorconfig
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.AssemblyInfoInputs.cache
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.AssemblyInfo.cs
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.csproj.CoreCompileInputs.cache
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.MvcApplicationPartsAssemblyInfo.cs
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.MvcApplicationPartsAssemblyInfo.cache
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.sourcelink.json
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets.build.json
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets.development.json
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets\msbuild.server.Microsoft.AspNetCore.StaticWebAssets.props
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets\msbuild.build.server.props
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.server.props
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.server.props
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets.pack.json
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\scopedcss\bundle\server.styles.css
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.csproj.Up2Date
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.dll
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\refint\server.dll
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.pdb
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\server.genruntimeconfig.cache
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\ref\server.dll
+D:\FiveM API\Wome-fashion-shop-main\server\bin\Debug\net6.0\server.staticwebassets.endpoints.json
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets\msbuild.server.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\FiveM API\Wome-fashion-shop-main\server\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt

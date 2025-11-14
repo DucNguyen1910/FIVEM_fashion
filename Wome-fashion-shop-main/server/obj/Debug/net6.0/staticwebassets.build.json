@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "JZufstBTGYH8tUaorLYh6tp0eSLgbg3fI/hUbGZeV2g=",
+  "Source": "server",
+  "BasePath": "_content/server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "server\\wwwroot",
+      "Source": "server",
+      "ContentRoot": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\2d047309-4a2f-44ff-8670-2af8ff067ea5.png",
+      "SourceId": "server",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "RelativePath": "images/2d047309-4a2f-44ff-8670-2af8ff067ea5#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5690eup6qp",
+      "Integrity": "bUSi3FdEGP4z5WNSwbKIic1/KvnXa08cu5AwrejwSJw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\2d047309-4a2f-44ff-8670-2af8ff067ea5.png"
+    },
+    {
+      "Identity": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\55e04171-5f85-4512-973d-4c994ae69bee.jpg",
+      "SourceId": "server",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "RelativePath": "images/55e04171-5f85-4512-973d-4c994ae69bee#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "erj9vo1jmt",
+      "Integrity": "Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\55e04171-5f85-4512-973d-4c994ae69bee.jpg"
+    },
+    {
+      "Identity": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\7770eb6b-5ac2-4d13-ba09-70b1f6575b00.jpg",
+      "SourceId": "server",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\",
+      "BasePath": "_content/server",
+      "RelativePath": "images/7770eb6b-5ac2-4d13-ba09-70b1f6575b00#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "erj9vo1jmt",
+      "Integrity": "Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\7770eb6b-5ac2-4d13-ba09-70b1f6575b00.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/2d047309-4a2f-44ff-8670-2af8ff067ea5.5690eup6qp.png",
+      "AssetFile": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\2d047309-4a2f-44ff-8670-2af8ff067ea5.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "687930"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bUSi3FdEGP4z5WNSwbKIic1/KvnXa08cu5AwrejwSJw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 19 Dec 2024 03:39:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5690eup6qp"
+        },
+        {
+          "Name": "label",
+          "Value": "images/2d047309-4a2f-44ff-8670-2af8ff067ea5.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bUSi3FdEGP4z5WNSwbKIic1/KvnXa08cu5AwrejwSJw="
+        }
+      ]
+    },
+    {
+      "Route": "images/2d047309-4a2f-44ff-8670-2af8ff067ea5.png",
+      "AssetFile": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\2d047309-4a2f-44ff-8670-2af8ff067ea5.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "687930"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bUSi3FdEGP4z5WNSwbKIic1/KvnXa08cu5AwrejwSJw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 19 Dec 2024 03:39:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bUSi3FdEGP4z5WNSwbKIic1/KvnXa08cu5AwrejwSJw="
+        }
+      ]
+    },
+    {
+      "Route": "images/55e04171-5f85-4512-973d-4c994ae69bee.erj9vo1jmt.jpg",
+      "AssetFile": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\55e04171-5f85-4512-973d-4c994ae69bee.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 11 Nov 2024 08:30:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "erj9vo1jmt"
+        },
+        {
+          "Name": "label",
+          "Value": "images/55e04171-5f85-4512-973d-4c994ae69bee.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0="
+        }
+      ]
+    },
+    {
+      "Route": "images/55e04171-5f85-4512-973d-4c994ae69bee.jpg",
+      "AssetFile": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\55e04171-5f85-4512-973d-4c994ae69bee.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 11 Nov 2024 08:30:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0="
+        }
+      ]
+    },
+    {
+      "Route": "images/7770eb6b-5ac2-4d13-ba09-70b1f6575b00.erj9vo1jmt.jpg",
+      "AssetFile": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\7770eb6b-5ac2-4d13-ba09-70b1f6575b00.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 19 Dec 2024 03:39:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "erj9vo1jmt"
+        },
+        {
+          "Name": "label",
+          "Value": "images/7770eb6b-5ac2-4d13-ba09-70b1f6575b00.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0="
+        }
+      ]
+    },
+    {
+      "Route": "images/7770eb6b-5ac2-4d13-ba09-70b1f6575b00.jpg",
+      "AssetFile": "D:\\FiveM API\\Wome-fashion-shop-main\\server\\wwwroot\\images\\7770eb6b-5ac2-4d13-ba09-70b1f6575b00.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 19 Dec 2024 03:39:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Snu4aj9Tq902ZNGe720mK9xdw8ifL2pfzm1TvBah6Y0="
+        }
+      ]
+    }
+  ]
+}
